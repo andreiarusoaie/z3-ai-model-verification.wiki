@@ -1,0 +1,1 @@
+* Verbose "documentation" for Z3: https://github.com/Z3Prover/z3/issues/1787
